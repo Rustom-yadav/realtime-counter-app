@@ -48,4 +48,4 @@ This app serves as:
 - A foundation for timers, scoreboards, or dashboards
 - A portfolio-ready JavaScript mini project
 
-## live demo - [Realtime Counter App](link-to-live-demo)
+## live demo - [https://rustom-yadav.github.io/realtime-counter-app/)
